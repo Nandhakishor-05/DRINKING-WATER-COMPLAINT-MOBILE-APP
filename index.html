@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Drinking Water Complaint System</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Banner -->
+  <div class="banner">
+
+    <div class="left-section">
+
+      <div class="title">
+        <h1>DRINKING WATER COMPLAINT MOBILE APP</h1>
+      </div>
+
+      <div class="subtitle">
+        (Community Service Mini-Project)
+      </div>
+
+      <div class="info">
+
+        <p>
+          <b>Student:</b>
+          SANA NANDHA KISHOR |
+          <b>Hall Ticket:</b> 31A6
+        </p>
+
+        <p>
+          <b>Batch:</b>
+          CSP XIX Batch - CAI-B Section Batch-IX |
+          <b>Guide:</b> Mrs.B Drakshayani
+        </p>
+
+        <p class="topic">
+          11. Water and Sanitation Apps (121-130)
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Dashboard -->
+  <div class="dashboard">
+
+    <!-- Top Cards -->
+    <div class="cards">
+
+      <div class="card">
+        <h3>Total Complaints</h3>
+        <p id="total">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Pending</h3>
+        <p id="pending">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Resolved</h3>
+        <p id="resolved">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Urgent Cases</h3>
+        <p id="urgent">0</p>
+      </div>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+
+      <!-- Complaint Form -->
+      <div class="panel">
+
+        <h2>Add Drinking Water Complaint</h2>
+
+        <form id="complaintForm">
+
+          <input type="text" id="name" placeholder="Citizen Name" required />
+
+          <input type="text" id="village" placeholder="Village / Area" required />
+
+          <input type="text" id="problem" placeholder="Complaint Type" required />
+
+          <input type="date" id="date" required />
+
+          <select id="status">
+            <option value="Pending">Pending</option>
+            <option value="Resolved">Resolved</option>
+            <option value="Urgent">Urgent</option>
+          </select>
+
+          <textarea id="remarks" placeholder="Complaint Description"></textarea>
+
+          <button type="submit" class="btn">
+            Submit Complaint
+          </button>
+
+        </form>
+
+      </div>
+
+      <!-- Complaint Records -->
+      <div class="panel">
+
+        <h2>Complaint Records</h2>
+
+        <div class="top-bar">
+
+          <input type="text" id="search" placeholder="Search complaints..." />
+
+          <div class="actions">
+            <button class="refresh">Refresh</button>
+
+            <button class="print" onclick="window.print()">
+              Print Report
+            </button>
+
+            <button class="live">Live Sync ON</button>
+          </div>
+
+        </div>
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Village</th>
+              <th>Complaint</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody id="tableBody">
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+
+</body>
+</html>
